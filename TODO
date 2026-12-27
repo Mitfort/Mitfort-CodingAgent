@@ -1,0 +1,8 @@
+--- WORKING AGENT HERNESS --- 
+[] - Connecting the LLM provider 
+[] - Initializing the agent's environment 
+[] - Loading necessary libraries and dependencies 
+
+--- GITHUB COMMITMENT --- 
+[] - Agent writes description of the code changes following the guidelines provided 
+[] - Agent creates a pull request with the code changes 
