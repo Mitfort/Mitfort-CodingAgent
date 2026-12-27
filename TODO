@@ -1,8 +1,23 @@
---- WORKING AGENT HERNESS --- 
+--- WORKING AGENT HERNESS ---
 [] - Connecting the LLM provider 
 [] - Initializing the agent's environment 
 [] - Loading necessary libraries and dependencies 
 
---- GITHUB COMMITMENT --- 
+--- GITHUB COMMITMENT ---
 [] - Agent writes description of the code changes following the guidelines provided 
 [] - Agent creates a pull request with the code changes 
+
+--- 
+NON-AGENT TASKS
+===============
+--- DOCKER --- 
+[] - Building the Docker image for the agent's environment 
+[] - Running the Docker container to ensure proper functionality
+
+--- CI/CD PIPELINE --- 
+[] - Setting up continuous integration and deployment for the agent's code 
+[] - Running automated tests to validate the code changes 
+[] - Deploying the updated agent to the production environment
+
+--- DOCUMENTATION --- 
+[] - Updating the README file 
